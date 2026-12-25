@@ -23,7 +23,11 @@
 </p>
 
 <p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Tools I use: JavaScript, Python, React, HTML, CSS, FastAPI, MongoDB, Git, Vercel">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use">
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,py,react,html,css,fastapi,mongodb,git,vercel&theme=dark" alt="JavaScript, Python, React, HTML, CSS, FastAPI, MongoDB, Git, Vercel">
 </p>
 
 
@@ -41,13 +45,7 @@
 <img src="https://streak-stats.demolab.com/?user=motalib-code&theme=github-dark-blue&hide_border=true&ring=B7FF00&fire=B7FF00&currStreakLabel=B7FF00" alt="GitHub streak"/>
 </div>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=motalib-code&theme=github-dark&hide_border=true&color=B7FF00&line=B7FF00&point=ffffff" width="100%" alt="Contribution activity graph">
-</p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=motalib-code&label=Profile%20views&color=B7FF00&style=flat" alt="Profile views">
-</p>
 
 <p align="center">
   <img src="profile/snake.svg" width="100%" alt="Contribution snake animation">
