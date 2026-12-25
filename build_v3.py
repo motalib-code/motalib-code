@@ -22,11 +22,13 @@ def defs(w, h, seed=3):
 <radialGradient id="glowL"><stop offset="0" stop-color="#b7ff00" stop-opacity="0.35"/><stop offset="1" stop-color="#b7ff00" stop-opacity="0"/></radialGradient>
 </defs>
 <rect width="{w}" height="{h}" rx="20" fill="url(#bg)"/>
-<ellipse cx="{w*0.16}" cy="-40" rx="{w*0.42}" ry="{h*0.85}" fill="url(#glowP)"/>
-<ellipse cx="{w*0.92}" cy="{h*0.75}" rx="{w*0.36}" ry="{h*0.8}" fill="url(#glowT)"/>
+<ellipse cx="{w*0.16}" cy="-40" rx="{w*0.42}" ry="{h*0.85}" fill="url(#glowP)"><animate attributeName="opacity" values="0.65;1;0.65" dur="6s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="{w*0.92}" cy="{h*0.75}" rx="{w*0.36}" ry="{h*0.8}" fill="url(#glowT)"><animate attributeName="opacity" values="1;0.55;1" dur="7s" repeatCount="indefinite"/></ellipse>
 <ellipse cx="{w*0.52}" cy="{h+50}" rx="{w*0.34}" ry="{h*0.62}" fill="url(#glowL)"/>
 {stars}
-<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="19" fill="none" stroke="#3a4166"/>'''
+<rect x="-260" y="0" width="190" height="{h}" fill="#ffffff" opacity="0.05" transform="skewX(-16)"><animate attributeName="x" values="-320;{w+160}" dur="6.5s" repeatCount="indefinite"/></rect>
+<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="19" fill="none" stroke="#3a4166"/>
+<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="19" fill="none" stroke="{ACCENT}" stroke-opacity="0.35" stroke-dasharray="26 340"><animate attributeName="stroke-dashoffset" values="366;0" dur="7s" repeatCount="indefinite"/></rect>'''
 
 def panel(w, h, body, seed=3):
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img">{defs(w,h,seed)}{body}</svg>\n'
@@ -41,7 +43,7 @@ for i, (r, col, dur) in enumerate([(58, "#00e5ff", 7), (92, "#b7ff00", 11), (128
 hero = f'''
 <text x="64" y="72" font-family="{MONO}" font-size="20" fill="{ACCENT}">~ $</text>
 <rect x="112" y="52" width="12" height="24" fill="{ACCENT}"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
-<text x="64" y="152" font-family="{FONT}" font-size="72" font-weight="800" fill="{TEXT}">Sk Motalib</text>
+<text x="64" y="152" font-family="{FONT}" font-size="72" font-weight="800" fill="{TEXT}">Sk Motalib<animate attributeName="opacity" values="1;0.86;1" dur="4s" repeatCount="indefinite"/></text>
 <text x="64" y="202" font-family="{FONT}" font-size="27" fill="{MUTED}">AI/ML developer <tspan fill="{ACCENT}">/</tspan> frontend builder <tspan fill="{ACCENT}">/</tspan> hackathon builder</text>
 <rect x="64" y="238" width="196" height="40" rx="20" fill="{ACCENT}"/>
 <text x="162" y="265" font-family="{MONO}" font-size="17" font-weight="700" fill="#10160a" text-anchor="middle">@motalib-code</text>
@@ -104,6 +106,7 @@ projects = [
 ]
 for i, (name, d1, d2, lang, lc, ac, blob) in enumerate(projects, 1):
     body = f'''
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="{3.4+i*0.5}s" repeatCount="indefinite"/>
 <circle cx="560" cy="-30" r="120" fill="{blob}" opacity="0.75"/>
 <text x="36" y="62" font-family="{FONT}" font-size="27" font-weight="800" fill="{TEXT}">{esc(name)}</text>
 <text x="36" y="102" font-family="{FONT}" font-size="18" fill="{MUTED}">{esc(d1)}</text>
@@ -111,6 +114,7 @@ for i, (name, d1, d2, lang, lc, ac, blob) in enumerate(projects, 1):
 <circle cx="44" cy="172" r="7" fill="{lc}"/>
 <text x="62" y="179" font-family="{FONT}" font-size="16" fill="{MUTED}">{esc(lang)}</text>
 <text x="554" y="179" font-family="{MONO}" font-size="16" font-weight="700" fill="{ac}" text-anchor="end">open repo -&gt;<animate attributeName="opacity" values="1;0.45;1" dur="2.4s" begin="{i*0.4}s" repeatCount="indefinite"/></text>
+</g>
 '''
     open(f"{OUT}/project-{i}.svg", "w").write(panel(590, 205, body, 20 + i))
 
