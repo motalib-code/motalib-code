@@ -26,6 +26,15 @@
   <img src="assets/tools.svg" width="100%" alt="Tools I use: Python, JavaScript, React, HTML5, CSS3, FastAPI, TensorFlow, PyTorch, scikit-learn, MongoDB, MySQL, AWS, Firebase, Git">
 </p>
 
+
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="motalib-code's last 12 months of contributions as an animated city, one building per day. Updated daily.">
+</p>
+
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of motalib-code's contribution graph. Updated daily.">
+</p>
+
 <div align="center">
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=motalib-code&show_icons=true&theme=github_dark&hide_border=true&title_color=B7FF00&icon_color=B7FF00" alt="GitHub stats"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=motalib-code&layout=compact&theme=github_dark&hide_border=true&title_color=B7FF00" alt="Top languages"/>
