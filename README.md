@@ -32,6 +32,10 @@
 
 
 <p align="center">
+  <img src="assets/contributions.svg" width="100%" alt="378 contributions in the last 12 months, 86 active days, 19 days best streak, 15 best day, 113 public repos">
+</p>
+
+<p align="center">
   <img src="profile/city-3d.svg" width="100%" alt="motalib-code's last 12 months of contributions as an animated city, one building per day. Updated daily.">
 </p>
 

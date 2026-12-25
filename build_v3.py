@@ -125,3 +125,26 @@ tools = f'''
 '''
 open(f"{OUT}/tools.svg", "w").write(panel(1200, 76, tools, 31))
 print("v3 panels generated")
+
+# CONTRIBUTIONS MENTION PANEL
+stats = [("378", "contributions", "last 12 months"), ("86", "active days", "of coding"),
+         ("19", "days best streak", "in a row"), ("15", "best day", "contributions"),
+         ("113", "public repos", "on GitHub")]
+cells = ""
+for i, (num, label, sub) in enumerate(stats):
+    x = 70 + i * 222
+    cells += f'''
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="{3+i*0.6}s" repeatCount="indefinite"/>
+<text x="{x}" y="128" font-family="{FONT}" font-size="58" font-weight="800" fill="{ACCENT}">{num}
+<animate attributeName="opacity" values="1;0.75;1" dur="3s" begin="{i*0.4}s" repeatCount="indefinite"/></text>
+<text x="{x}" y="162" font-family="{FONT}" font-size="19" font-weight="700" fill="{TEXT}">{label}</text>
+<text x="{x}" y="188" font-family="{MONO}" font-size="14" fill="{MUTED}">{sub}</text></g>'''
+    if i < 4:
+        cells += f'<line x1="{x+196}" y1="82" x2="{x+196}" y2="188" stroke="#3a4166"/>'
+contrib = f'''
+<text x="48" y="50" font-family="{MONO}" font-size="18" fill="{ACCENT}">~/contributions</text>
+<text x="1152" y="50" font-family="{MONO}" font-size="15" fill="{MUTED}" text-anchor="end">@motalib-code · updated 25 Dec 2026</text>
+{cells}
+'''
+open(f"{OUT}/contributions.svg", "w").write(panel(1200, 225, contrib, 41))
+print("contributions panel generated")
