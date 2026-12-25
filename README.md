@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sk-motalib-/"><img src="assets/link-1.svg" width="48%" alt="LinkedIn in/sk-motalib-"></a>
-  <a href="https://asaantechtips.blogspot.com/"><img src="assets/link-2.svg" width="48%" alt="Blog: Asaan Tech Tips"></a>
+  <a href="https://github.com/motalib-code"><img src="assets/link-2.svg" width="48%" alt="GitHub @motalib-code"></a>
 </p>
 
 <p align="center">
@@ -16,14 +16,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/motalib-code/-INDIA-RUNS"><img src="assets/project-1.svg" width="49%" alt="CortexRank: resume-JD matching with FAISS + BM25 hybrid retrieval"></a>
-  <a href="https://github.com/motalib-code/Swasti-ai-assistance"><img src="assets/project-2.svg" width="49%" alt="Swasti AI Assistance: intelligent virtual assistant"></a>
-  <a href="https://github.com/motalib-code/AI-Powered-Legal-Contract-Analyzer"><img src="assets/project-3.svg" width="49%" alt="AI Legal Contract Analyzer: NLP + ML contract summaries"></a>
-  <a href="https://github.com/motalib-code/chess_game-AWS"><img src="assets/project-4.svg" width="49%" alt="Chess Game on AWS"></a>
+  <a href="https://github.com/motalib6/ODISHA-ROAD-INTELLIGENCE"><img src="assets/project-1.svg" width="49%" alt="ODISHA-ROAD-INTELLIGENCE: AI traffic management, accident detection and emergency response for Odisha roads."></a>
+  <a href="https://github.com/motalib6/RoadAthena_GoaBuildathon"><img src="assets/project-2.svg" width="49%" alt="RoadAthena_GoaBuildathon: YOLO accident detection with congestion-aware ambulance routing."></a>
+  <a href="https://github.com/motalib6/repsquad-100"><img src="assets/project-3.svg" width="49%" alt="repsquad-100: Beginner fitness app friends use together: daily missions and photo proof."></a>
+  <a href="https://github.com/motalib6/shipready"><img src="assets/project-4.svg" width="49%" alt="shipready: Atlassian Rovo agent answering: is this version ready to ship?"></a>
 </p>
 
 <p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Tools I use: Python, JavaScript, React, HTML5, CSS3, FastAPI, TensorFlow, PyTorch, scikit-learn, MongoDB, MySQL, AWS, Firebase, Git">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: JavaScript, Python, React, HTML, CSS, FastAPI, MongoDB, Git, Vercel">
 </p>
 
 
@@ -47,4 +47,8 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=motalib-code&label=Profile%20views&color=B7FF00&style=flat" alt="Profile views">
+</p>
+
+<p align="center">
+  <img src="profile/snake.svg" width="100%" alt="Contribution snake animation">
 </p>

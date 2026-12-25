@@ -15,8 +15,8 @@
 
 <circle cx="58" cy="55" r="17" fill="none" stroke="url(#acc)" stroke-width="3"><animate attributeName="r" values="15;20;15" dur="2.6s" repeatCount="indefinite"/></circle>
 <circle cx="58" cy="55" r="5" fill="#B7FF00"/>
-<text x="96" y="50" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#e6edf3">Blog — Asaan Tech Tips</text>
-<text x="96" y="80" font-family="Consolas, Menlo, monospace" font-size="16" fill="#8b949e">asaantechtips.blogspot.com</text>
+<text x="96" y="50" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#e6edf3">GitHub</text>
+<text x="96" y="80" font-family="Consolas, Menlo, monospace" font-size="16" fill="#8b949e">@motalib-code</text>
 <text x="540" y="66" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#B7FF00">&#8599;<animate attributeName="y" values="66;56;66" dur="1.8s" repeatCount="indefinite"/></text>
 
 </svg>

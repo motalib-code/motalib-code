@@ -102,11 +102,37 @@ def fish(days):
     sub = "the fish eats only the empty days — contribution days stay"
     return frame(W, H, "Fish Tank", sub, "".join(parts) + fish_svg)
 
+def snake(days):
+    cols = weeks(days)
+    W, H = 1200, 300
+    cell, gap = 15, 4
+    x0, y0 = 70, 110
+    parts, path = [], []
+    for wi, col in enumerate(cols):
+        order = range(7) if wi % 2 == 0 else range(6, -1, -1)
+        for di in order:
+            if di >= len(col): continue
+            d = col[di]
+            x = x0 + wi * (cell + gap); y = y0 + di * (cell + gap)
+            parts.append(f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="3" fill="{LEVELS[min(d["level"],4)]}" stroke="#30363d" stroke-width="0.5">'
+                         f'<animate attributeName="opacity" values="1;1;0.15;0.15" keyTimes="0;{min(0.98,(wi*7+di)/max(len(days),1)):.3f};{min(0.99,(wi*7+di)/max(len(days),1)+0.01):.3f};1" dur="24s" repeatCount="indefinite"/></rect>')
+            path.append(f"{x+cell/2},{y+cell/2}")
+    pts = ";".join(path[::7])
+    snake_svg = (f'<circle r="11" fill="{ACCENT}" stroke="{BG}" stroke-width="3">'
+                 f'<animateMotion dur="24s" repeatCount="indefinite" values="{pts}"/></circle>'
+                 f'<circle r="7" fill="#00e5a0" opacity="0.85">'
+                 f'<animateMotion dur="24s" begin="-0.35s" repeatCount="indefinite" values="{pts}"/></circle>'
+                 f'<circle r="5" fill="#26a641" opacity="0.7">'
+                 f'<animateMotion dur="24s" begin="-0.7s" repeatCount="indefinite" values="{pts}"/></circle>')
+    return frame(W, H, "Contribution Snake", "the snake eats the graph, day by day", "".join(parts) + snake_svg)
+
+
 def main():
     days = fetch()
     os.makedirs("profile", exist_ok=True)
     open("profile/city-3d.svg", "w").write(city(days))
     open("profile/fish.svg", "w").write(fish(days))
+    open("profile/snake.svg", "w").write(snake(days))
     print(f"drew city + fish from {len(days)} days, {sum(d['count'] for d in days)} contributions")
 
 if __name__ == "__main__":

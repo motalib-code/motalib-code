@@ -48,7 +48,7 @@ def chip(x, y, label):
 
 # ---- hero ----
 chips, cx = [], 64
-for c in ["@motalib-code", "GEC Bhubaneswar", "shipping in public"]:
+for c in ["@motalib-code", "GEC Bhubaneswar 2028", "shipping in public"]:
     s, w = chip(cx, 268, c); chips.append(s); cx += w + 14
 hero_body = dots(1200, 360) + f'''
 <circle cx="1052" cy="86" r="54" fill="none" stroke="url(#acc)" stroke-width="3" opacity="0.8">
@@ -70,29 +70,31 @@ open(f"{OUT}/hero.svg", "w").write(panel(1200, 360, hero_body))
 # ---- about ----
 lines = [
     ("I build AI that solves real problems.", True),
-    ("Open source, hackathons: idea to live prototype, fast.", False),
+    ("Open source: AboutCode, CircuitVerse, Meshery.", False),
     ("", False),
     ("B.Tech CSE (AI & ML) student at Gandhi Engineering College,", False),
-    ("Bhubaneswar. I build AI + frontend products: computer vision,", False),
-    ("intelligent dashboards and emergency-response systems.", False),
+    ("Bhubaneswar, graduating 2028. I build AI + frontend products:", False),
+    ("computer vision, intelligent dashboards and emergency-", False),
+    ("response systems, and contribute to open source for GSoC 2027.", False),
     ("", False),
-    ("Right now: building in public and writing Asaan Tech Tips.", False),
+    ("Right now: building Odisha Road Intelligence and preparing", False),
+    ("for GSoC 2027 with AboutCode.", False),
 ]
 texts = [f'<g font-family="{FONT}" font-size="27" font-weight="700">'
  '<text x="64" y="104" fill="#ffffff">I build AI that solves real problems.'
  '<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.42;0.5;0.92;1" dur="10s" repeatCount="indefinite"/></text>'
- '<text x="64" y="104" fill="{ACCENT}" opacity="0">Open source: idea to live prototype, fast.'
+ '<text x="64" y="104" fill="{ACCENT}" opacity="0">Hackathons: idea to live prototype, fast.'
  '<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.44;0.52;0.92;1" dur="10s" repeatCount="indefinite"/></text></g>']
 for i, (t, bold) in enumerate(lines):
     if i < 2: continue
     if t:
         texts.append(f'<text x="64" y="{104 + i*34}" font-family="{FONT}" font-size="{"27" if bold else "22"}" '
                      f'font-weight="{"700" if bold else "400"}" fill="{"#ffffff" if bold else MUTED}">{esc(t)}</text>')
-about_body = dots(1200, 400, 18, 13) + f'''
+about_body = dots(1200, 460, 18, 13) + f'''
 <text x="64" y="58" font-family="{MONO}" font-size="18" fill="{ACCENT}">// about</text>
 {''.join(texts)}
 '''
-open(f"{OUT}/about.svg", "w").write(panel(1200, 400, about_body))
+open(f"{OUT}/about.svg", "w").write(panel(1200, 460, about_body))
 
 # ---- link cards ----
 def link_card(fname, label, handle):
@@ -106,7 +108,7 @@ def link_card(fname, label, handle):
     open(f"{OUT}/{fname}", "w").write(panel(590, 110, body))
 
 link_card("link-1.svg", "LinkedIn", "in/sk-motalib-")
-link_card("link-2.svg", "Blog — Asaan Tech Tips", "asaantechtips.blogspot.com")
+link_card("link-2.svg", "GitHub", "@motalib-code")
 
 # ---- section header ----
 header_body = f'''
@@ -118,10 +120,10 @@ open(f"{OUT}/header-work.svg", "w").write(panel(1200, 130, header_body))
 
 # ---- project cards ----
 projects = [
-    ("CortexRank", "Resume–JD matching with FAISS + BM25 hybrid", "retrieval, cross-encoder reranking and LLM scoring.", "Python", "#3572A5"),
-    ("Swasti AI Assistance", "Intelligent virtual assistant for queries,", "recommendations and everyday task support.", "Python", "#3572A5"),
-    ("AI Legal Contract Analyzer", "NLP + ML tool that extracts key clauses and", "summarises legal contracts in plain English.", "Python", "#3572A5"),
-    ("Chess Game on AWS", "Playable chess game built and deployed", "with Python on AWS.", "Python", "#3572A5"),
+    ("ODISHA-ROAD-INTELLIGENCE", "AI traffic management, accident detection and", "emergency response for Odisha roads.", "JavaScript", "#f1e05a"),
+    ("RoadAthena_GoaBuildathon", "YOLO accident detection with congestion-aware", "ambulance routing.", "Python", "#3572A5"),
+    ("repsquad-100", "Beginner fitness app friends use together:", "daily missions and photo proof.", "JavaScript", "#f1e05a"),
+    ("shipready", "Atlassian Rovo agent answering: is this", "version ready to ship?", "JavaScript", "#f1e05a"),
 ]
 for i, (name, d1, d2, lang, color) in enumerate(projects, 1):
     body = dots(590, 190, 16, 20 + i) + f'''<rect x="0" y="0" width="590" height="5" fill="url(#acc)"><animate attributeName="opacity" values="0.35;1;0.35" dur="3s" begin="{i*0.5}s" repeatCount="indefinite"/></rect>
@@ -135,8 +137,7 @@ for i, (name, d1, d2, lang, color) in enumerate(projects, 1):
     open(f"{OUT}/project-{i}.svg", "w").write(panel(590, 190, body))
 
 # ---- tools ----
-tools = ["Python", "JavaScript", "React", "HTML5", "CSS3", "FastAPI", "TensorFlow",
-         "PyTorch", "scikit-learn", "MongoDB", "MySQL", "AWS", "Firebase", "Git"]
+tools = ["JavaScript", "Python", "React", "HTML", "CSS", "FastAPI", "MongoDB", "Git", "Vercel"]
 chips, cx, cy = [], 64, 78
 for t in tools:
     s, w = chip(cx, cy, t)
