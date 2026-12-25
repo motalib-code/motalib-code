@@ -68,11 +68,18 @@ def city(days):
             top = f"rgb({min(r+70,255)},{min(g+70,255)},{min(b+70,255)})"
             side = f"rgb({r},{g},{b})"
             s = 11
+            delay = wi * 0.14 + di * 0.05
             parts.append(
-                f'<polygon points="{cx},{cy-hgt} {cx+s},{cy-hgt-s*0.5} {cx},{cy-hgt-s} {cx-s},{cy-hgt-s*0.5}" fill="{top}">'
-                f'<animate attributeName="opacity" values="0.8;1;0.8" dur="4s" begin="{(wi%10)*0.3:.1f}s" repeatCount="indefinite"/></polygon>'
-                f'<polygon points="{cx-s},{cy-hgt-s*0.5} {cx},{cy-hgt} {cx},{cy} {cx-s},{cy-s*0.5}" fill="{side}" opacity="0.75"/>'
-                f'<polygon points="{cx+s},{cy-hgt-s*0.5} {cx},{cy-hgt} {cx},{cy} {cx+s},{cy-s*0.5}" fill="{side}"/>')
+                f'<g transform="translate({cx},{cy})"><g>'
+                f'<animateTransform attributeName="transform" type="scale" values="1 0.15;1 1;1 1;1 0.15" keyTimes="0;0.18;0.82;1" dur="9s" begin="{delay:.2f}s" repeatCount="indefinite"/>'
+                f'<polygon points="0,{-hgt} {s},{-hgt-s*0.5} 0,{-hgt-s} {-s},{-hgt-s*0.5}" fill="{top}"/>'
+                f'<polygon points="{-s},{-hgt-s*0.5} 0,{-hgt} 0,0 {-s},{-s*0.5}" fill="{side}" opacity="0.75"/>'
+                f'<polygon points="{s},{-hgt-s*0.5} 0,{-hgt} 0,0 {s},{-s*0.5}" fill="{side}"/>'
+                f'</g></g>')
+            if d["count"] >= 8:
+                parts.append(f'<circle cx="{cx}" cy="{cy-hgt-s-7}" r="3.2" fill="#ffffff">'
+                             f'<animate attributeName="opacity" values="0;1;0" dur="2.2s" begin="{delay:.2f}s" repeatCount="indefinite"/>'
+                             f'<animate attributeName="cy" values="{cy-hgt-s-4};{cy-hgt-s-16}" dur="2.2s" begin="{delay:.2f}s" repeatCount="indefinite"/></circle>')
     stats = (f'<text x="48" y="600" font-family="{MONO}" font-size="15" fill="{MUTED}">'
              f'one building per day · taller = more contributions · {total} contributions · {active} active days · best streak {streak(days)} days</text>')
     return frame(W, H, "~/year-in-code", "", "".join(parts) + stats)
@@ -99,12 +106,23 @@ def fish(days):
 <g><animateTransform attributeName="transform" type="translate" values="70,215; 1080,215; 70,215" dur="26s" repeatCount="indefinite"/>
 <g><animateTransform attributeName="transform" type="translate" values="0,0; 0,-18; 0,0" dur="3s" repeatCount="indefinite"/>
 <path d="M0,0 Q28,-22 60,0 Q28,22 0,0 Z" fill="{ACCENT}"/>
-<path d="M2,0 L-24,-16 L-24,16 Z" fill="#00e5a0"/>
+<g><animateTransform attributeName="transform" type="rotate" values="-14 0 0;14 0 0;-14 0 0" dur="0.7s" repeatCount="indefinite"/>
+<path d="M2,0 L-26,-17 L-20,0 L-26,17 Z" fill="#00e5a0"/></g>
+<path d="M22,-8 Q30,-22 40,-10 Q30,-4 22,-8 Z" fill="#00e5a0" opacity="0.85"/>
 <circle cx="45" cy="-4" r="4.5" fill="#0b1026"/></g></g>"""
     stats = (f'<text x="48" y="345" font-family="{MONO}" font-size="16" fill="{MUTED}">'
              f'{active} active days · {total} contributions · {empty} empty days of fish food</text>'
              f'<text x="1152" y="345" font-family="{MONO}" font-size="15" fill="{MUTED}" text-anchor="end">refilled daily</text>')
-    body = (f'<text x="1152" y="52" font-family="{MONO}" font-size="15" fill="{MUTED}" text-anchor="end">'
+    bubbles = "".join(
+        f'<circle cx="{120+i*95}" cy="300" r="{3+i%4}" fill="none" stroke="#9fd8ff" stroke-opacity="0.7">'
+        f'<animate attributeName="cy" values="305;105" dur="{5+i%4}s" begin="{i*0.8:.1f}s" repeatCount="indefinite"/>'
+        f'<animate attributeName="opacity" values="0;0.8;0" dur="{5+i%4}s" begin="{i*0.8:.1f}s" repeatCount="indefinite"/></circle>'
+        for i in range(11))
+    waves = "".join(
+        f'<path d="M0,{92+i*7} Q150,{84+i*7} 300,{92+i*7} T600,{92+i*7} T900,{92+i*7} T1200,{92+i*7}" fill="none" stroke="#3fa9d9" stroke-opacity="0.28" stroke-width="2">'
+        f'<animate attributeName="d" values="M0,{92+i*7} Q150,{84+i*7} 300,{92+i*7} T600,{92+i*7} T900,{92+i*7} T1200,{92+i*7};M0,{92+i*7} Q150,{100+i*7} 300,{92+i*7} T600,{92+i*7} T900,{92+i*7} T1200,{92+i*7};M0,{92+i*7} Q150,{84+i*7} 300,{92+i*7} T600,{92+i*7} T900,{92+i*7} T1200,{92+i*7}" dur="{3+i}s" repeatCount="indefinite"/></path>'
+        for i in range(3))
+    body = (waves + bubbles + f'<text x="1152" y="52" font-family="{MONO}" font-size="15" fill="{MUTED}" text-anchor="end">'
             f'the fish only eats empty days. the commits stay.</text>' + "".join(parts) + fish_svg + stats)
     return frame(W, H, "~/fish-tank", "", body)
 
