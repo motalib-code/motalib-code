@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130" role="img">
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/>
+<stop offset="0" stop-color="#0d1117"><animate attributeName="stop-color" values="#0d1117;#101a14;#0d1117" dur="9s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#161b22"><animate attributeName="stop-color" values="#161b22;#0d1f16;#161b22" dur="9s" repeatCount="indefinite"/></stop>
 </linearGradient>
 <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
 <stop offset="0" stop-color="#B7FF00"/><stop offset="1" stop-color="#00e5a0"/>
@@ -9,10 +9,12 @@
 
 </defs>
 <rect width="1200" height="130" rx="18" fill="url(#bg)"/>
+<rect x="-300" y="0" width="220" height="130" fill="#ffffff" opacity="0.045" transform="skewX(-18)">
+<animate attributeName="x" values="-350;1350" dur="7s" repeatCount="indefinite"/></rect>
 <rect x="1" y="1" width="1198" height="128" rx="17" fill="none" stroke="#30363d"/>
 
 <text x="64" y="72" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#e6edf3">Featured work</text>
 <text x="64" y="104" font-family="Consolas, Menlo, monospace" font-size="16" fill="#8b949e">things I built</text>
-<rect x="980" y="44" width="156" height="6" rx="3" fill="url(#acc)"/>
+<rect x="820" y="44" width="316" height="6" rx="3" fill="url(#acc)"><animate attributeName="width" values="80;316;80" dur="5s" repeatCount="indefinite"/><animate attributeName="x" values="1056;820;1056" dur="5s" repeatCount="indefinite"/></rect>
 
 </svg>
