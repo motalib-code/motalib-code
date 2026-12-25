@@ -1,21 +1,41 @@
-# 💫 About Me:
-AI & NLP Engineer |Python Developer | Microsoft Certified Azure AI Engineer | Expertise in APIs and OpenAI technologies | Former Intern: @IBM, @Microsoft, @CothonSolution |@Hactoberfest2025@EliteCoders| GfG Campus MantriHi, I’m SK Motalib, a passionate B.Tech student specializing in Artificial Intelligence and Machine Learning (AI/ML) and full-stack development. My academic journey has been fueled by a curiosity for cutting-edge technologies and a drive to solve real-world problems. With a strong foundation in data structures, algorithms, and cloud computing, I’ve earned recognition in national coding competitions, securing top ranks in hackathons and contributing to open-source AI projects on GitHub.<br><br>My professional experience spans diverse projects, from developing scalable web applications to deploying ML models for predictive analytics. I’ve worked as a frontend developer intern, leveraging React.js and Node.js to build user-friendly interfaces, and collaborated on AI-driven solutions for e-commerce platforms, optimizing recommendation systems by 20%. My technical skills include Python, JavaScript, TensorFlow, and AWS, complemented by soft skills like teamwork and effective communication, honed through leading cross-functional project teams.<br><br>Looking ahead, I aim to join a forward-thinking company like Microsoft, where I can contribute to innovative AI solutions and cloud technologies that impact millions. My goal is to push the boundaries of AI/ML, creating systems that are ethical, scalable, and transformative. I’m excited to grow as a full-stack developer and AI specialist, delivering value to industries through technology.<br>
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="SK Motalib. AI/ML developer / frontend builder / hackathon builder.">
+</p>
 
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="I build AI that solves real problems. B.Tech CSE (AI and ML) student at Gandhi Engineering College, Bhubaneswar. I build AI + frontend products: computer vision, intelligent dashboards and emergency-response systems.">
+</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/sk-motalib-/"><img src="assets/link-1.svg" width="48%" alt="LinkedIn in/sk-motalib-"></a>
+  <a href="https://asaantechtips.blogspot.com/"><img src="assets/link-2.svg" width="48%" alt="Blog: Asaan Tech Tips"></a>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/sk-motalib-/) 
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
 
-# 💻 Tech Stack:
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![Appwrite](https://img.shields.io/badge/Appwrite-%23FD366E.svg?style=for-the-badge&logo=appwrite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Gitea](https://img.shields.io/badge/Gitea-34495E?style=for-the-badge&logo=gitea&logoColor=5D9425) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-<img width="860" height="546" alt="image" src="https://github.com/user-attachments/assets/d1164f45-e191-4477-add6-05afbc87985b" />
+<p align="center">
+  <a href="https://github.com/motalib-code/-INDIA-RUNS"><img src="assets/project-1.svg" width="49%" alt="CortexRank: resume-JD matching with FAISS + BM25 hybrid retrieval"></a>
+  <a href="https://github.com/motalib-code/Swasti-ai-assistance"><img src="assets/project-2.svg" width="49%" alt="Swasti AI Assistance: intelligent virtual assistant"></a>
+  <a href="https://github.com/motalib-code/AI-Powered-Legal-Contract-Analyzer"><img src="assets/project-3.svg" width="49%" alt="AI Legal Contract Analyzer: NLP + ML contract summaries"></a>
+  <a href="https://github.com/motalib-code/chess_game-AWS"><img src="assets/project-4.svg" width="49%" alt="Chess Game on AWS"></a>
+</p>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=motalib-code&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=motalib-code&theme=nightowl&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=motalib-code&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: Python, JavaScript, React, HTML5, CSS3, FastAPI, TensorFlow, PyTorch, scikit-learn, MongoDB, MySQL, AWS, Firebase, Git">
+</p>
 
----
-[![](https://komarev.com/ghpvc/?username=motalib-code&icon=0&color=0)](https://visitcount.itsvg.in)
+<div align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=motalib-code&show_icons=true&theme=github_dark&hide_border=true&title_color=B7FF00&icon_color=B7FF00" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=motalib-code&layout=compact&theme=github_dark&hide_border=true&title_color=B7FF00" alt="Top languages"/>
+<img src="https://streak-stats.demolab.com/?user=motalib-code&theme=github-dark-blue&hide_border=true&ring=B7FF00&fire=B7FF00&currStreakLabel=B7FF00" alt="GitHub streak"/>
+</div>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=motalib-code&theme=github-dark&hide_border=true&color=B7FF00&line=B7FF00&point=ffffff" width="100%" alt="Contribution activity graph">
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=motalib-code&label=Profile%20views&color=B7FF00&style=flat" alt="Profile views">
+</p>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="110" viewBox="0 0 590 110" role="img">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/>
+</linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#B7FF00"/><stop offset="1" stop-color="#00e5a0"/>
+</linearGradient>
+
+</defs>
+<rect width="590" height="110" rx="18" fill="url(#bg)"/>
+<rect x="1" y="1" width="588" height="108" rx="17" fill="none" stroke="#30363d"/>
+
+<circle cx="58" cy="55" r="17" fill="none" stroke="url(#acc)" stroke-width="3"/>
+<circle cx="58" cy="55" r="5" fill="#B7FF00"/>
+<text x="96" y="50" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#e6edf3">LinkedIn</text>
+<text x="96" y="80" font-family="Consolas, Menlo, monospace" font-size="16" fill="#8b949e">in/sk-motalib-</text>
+<text x="540" y="66" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#B7FF00">&#8599;</text>
+
+</svg>
