@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fish Tank Game — SK Motalib</title>
+<style>
+body{margin:0;background:#070a18;color:#f0f3f8;font-family:Segoe UI,Helvetica,Arial,sans-serif;text-align:center}
+h1{color:#b7ff00;font-family:Consolas,monospace;font-size:26px;margin:18px 0 4px}
+p{color:#a7b0c2;margin:4px 0 12px}
+#wrap{max-width:960px;margin:0 auto;padding:0 12px 24px}
+canvas{width:100%;border:1px solid #3a4166;border-radius:18px;background:linear-gradient(135deg,#171233,#0b1026 55%,#06222b);touch-action:none;cursor:pointer}
+button{background:#b7ff00;border:0;border-radius:999px;padding:12px 28px;font-size:17px;font-weight:700;cursor:pointer;margin:14px 6px}
+#score{font-family:Consolas,monospace;font-size:19px;color:#b7ff00}
+</style></head><body>
+<h1>~/fish-tank-game</h1>
+<p>Fish ko khaali din (neele dots) khilao. Contribution wale hare dabbe mat khao — woh SK ke 378 contributions hain!</p>
+<div id="score">Score: 0 &nbsp;·&nbsp; Time: 60</div>
+<div id="wrap"><canvas id="game" width="920" height="420"></canvas></div>
+<button onclick="start()">▶ Game Start Karo</button>
+<script>
+const cv=document.getElementById('game'),ctx=cv.getContext('2d');
+let fish={x:120,y:210,vx:2.2,vy:0},target=null,score=0,time=60,playing=false,timer=null,dots=[],blocks=[],bubbles=[];
+function setup(){
+  dots=[];blocks=[];bubbles=[];
+  for(let i=0;i<70;i++)dots.push({x:40+Math.random()*840,y:40+Math.random()*340,r:4,eaten:false});
+  for(let i=0;i<26;i++)blocks.push({x:40+Math.random()*830,y:40+Math.random()*330,s:18});
+  for(let i=0;i<24;i++)bubbles.push({x:Math.random()*920,y:Math.random()*420,r:2+Math.random()*4,s:.4+Math.random()});
+}
+function draw(){
+  ctx.clearRect(0,0,920,420);
+  bubbles.forEach(b=>{b.y-=b.s;if(b.y<0)b.y=420;ctx.beginPath();ctx.arc(b.x,b.y,b.r,0,7);ctx.strokeStyle='rgba(159,216,255,.6)';ctx.stroke();});
+  blocks.forEach(b=>{ctx.fillStyle='#86b800';ctx.beginPath();ctx.roundRect(b.x,b.y,b.s,b.s,4);ctx.fill();});
+  dots.forEach(d=>{if(d.eaten)return;ctx.beginPath();ctx.arc(d.x,d.y,d.r+Math.sin(Date.now()/300+d.x)*1.2,0,7);ctx.fillStyle='#9fd8ff';ctx.fill();});
+  const dir=fish.vx>=0?1:-1, wag=Math.sin(Date.now()/90)*8;
+  ctx.save();ctx.translate(fish.x,fish.y);ctx.scale(dir,1);
+  ctx.fillStyle='#00e5a0';ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(-34,-20+wag);ctx.lineTo(-26,0);ctx.lineTo(-34,20+wag);ctx.closePath();ctx.fill();
+  ctx.fillStyle='#b7ff00';ctx.beginPath();ctx.ellipse(16,0,34,19,0,0,7);ctx.fill();
+  ctx.fillStyle='#0b1026';ctx.beginPath();ctx.arc(36,-5,4.5,0,7);ctx.fill();
+  ctx.restore();
+  if(playing)requestAnimationFrame(step);
+}
+function step(){
+  if(target){const dx=target.x-fish.x,dy=target.y-fish.y,d=Math.hypot(dx,dy)||1;
+    fish.vx=dx/d*3.4;fish.vy=dy/d*3.4;}
+  fish.x+=fish.vx;fish.y+=fish.vy;
+  if(fish.x<40||fish.x>880)fish.vx*=-1;
+  if(fish.y<35||fish.y>385)fish.vy*=-1;
+  fish.x=Math.max(35,Math.min(885,fish.x));fish.y=Math.max(30,Math.min(390,fish.y));
+  dots.forEach(d=>{if(!d.eaten&&Math.hypot(d.x-fish.x,d.y-fish.y)<34){d.eaten=true;score+=10;update();}});
+  blocks.forEach(b=>{if(Math.hypot(b.x+9-fish.x,b.y+9-fish.y)<30){score=Math.max(0,score-15);b.x=-100;update();}});
+  draw();
+}
+function update(){document.getElementById('score').textContent='Score: '+score+'  ·  Time: '+time;}
+function start(){
+  setup();score=0;time=60;playing=true;fish={x:120,y:210,vx:2.2,vy:0};update();
+  clearInterval(timer);
+  timer=setInterval(()=>{time--;update();if(time<=0){playing=false;clearInterval(timer);
+    document.getElementById('score').textContent='Game Khatam! Score: '+score+' — SK ke 378 contributions safe rahe 🐟';}},1000);
+  requestAnimationFrame(step);
+}
+function pos(e){const r=cv.getBoundingClientRect(),t=e.touches?e.touches[0]:e;
+  target={x:(t.clientX-r.left)*920/r.width,y:(t.clientY-r.top)*420/r.height};}
+cv.addEventListener('mousemove',pos);cv.addEventListener('touchmove',e=>{e.preventDefault();pos(e);},{passive:false});
+document.addEventListener('keydown',e=>{const k={ArrowLeft:[-60,0],ArrowRight:[60,0],ArrowUp:[0,-60],ArrowDown:[0,60]}[e.key];
+  if(k){target={x:fish.x+k[0],y:fish.y+k[1]};e.preventDefault();}});
+setup();draw();
+</script></body></html>
